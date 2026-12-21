@@ -10,6 +10,11 @@
       "source": "/run",
       "destination": "/run/",
       "permanent": false
+    },
+    {
+      "source": "/cupons",
+      "destination": "/cupons/",
+      "permanent": false
     }
   ],
   "rewrites": [
@@ -28,6 +33,14 @@
     {
       "source": "/run/:path*",
       "destination": "https://lucassantuss-run.vercel.app/:path*"
+    },
+    {
+      "source": "/cupons/",
+      "destination": "https://lucassantuss-cupons.vercel.app/"
+    },
+    {
+      "source": "/cupons/:path*",
+      "destination": "https://lucassantuss-cupons.vercel.app/:path*"
     }
   ]
 }
